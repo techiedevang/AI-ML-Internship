@@ -1,0 +1,22 @@
+# --- Python environment ---
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# --- Data files ---
+# Don't track the raw dataset if it's large
+iris.csv
+
+# --- Machine Learning Artifacts ---
+# Don't track saved models or serialized encoders
+*.pkl
+
+# --- IDE settings ---
+.idea/
+.vscode/
+
+# --- Plots and reports ---
+# Don't track generated images (optional, depends on if you want to push them)
+*.png
